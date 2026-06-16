@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose 가 실제 테마를 그리므로 베이스만 둔다. -->
+    <style name="Theme.SeoinAuthoring" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
